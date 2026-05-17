@@ -7,6 +7,21 @@ The pipeline chains two YOLO models:
 1. **License plate detector** — locates the plate in the image.
 2. **Frame classifier** — runs on a padded crop around the plate and decides whether a frame is present.
 
+**Training curves:**
+
+![Training results](training/results/results.png)
+
+**Confusion matrix (normalized):**
+
+![Confusion matrix](training/results/confusion_matrix_normalized.png)
+
+**Validation batch — ground-truth labels:**
+
+![Validation labels](training/results/val_batch0_labels.jpg)
+
+**Validation batch — model predictions:**
+
+![Validation predictions](training/results/val_batch0_pred.jpg)
 ## Models
 
 | Model | Path | Source |
@@ -115,21 +130,7 @@ Final epoch (60) on validation set — full log in [training/results/results.csv
 | mAP@0.5 | **0.980** |
 | mAP@0.5:0.95 | **0.978** |
 
-**Training curves:**
 
-![Training results](training/results/results.png)
-
-**Confusion matrix (normalized):**
-
-![Confusion matrix](training/results/confusion_matrix_normalized.png)
-
-**Validation batch — ground-truth labels:**
-
-![Validation labels](training/results/val_batch0_labels.jpg)
-
-**Validation batch — model predictions:**
-
-![Validation predictions](training/results/val_batch0_pred.jpg)
 
 ### Reproducing the training
 
