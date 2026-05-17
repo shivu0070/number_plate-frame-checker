@@ -1,0 +1,7 @@
+path: data_v2/yolo_dataset
+train: images/train
+val: images/val
+
+names:
+  0: plate_with_frame
+  1: plate_without_frame
